@@ -1,0 +1,43 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.21/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.21",
+    "version": "1.0.0",
+    "id": "${{TEAMS_APP_ID}}",
+    "developer": {
+        "name": "Pimp My Prompt",
+        "websiteUrl": "https://www.example.com",
+        "privacyUrl": "https://www.example.com/privacy",
+        "termsOfUseUrl": "https://www.example.com/termofuse"
+    },
+    "icons": {
+        "color": "color2.png",
+        "outline": "outline.png"
+    },
+    "name": {
+        "short": "Pimp-My-Prompt-${{APP_NAME_SUFFIX}}",
+        "full": "Full name for Prompt-Helper"
+    },
+    "description": {
+        "short": "Pimp my prompt helps you to create better prompts for AI models.",
+        "full": "Learn how to create better prompts for AI models with Pimp my prompt. This app provides tips, examples, and best practices to enhance your prompt crafting skills."
+    },
+    "accentColor": "#FFFFFF",
+    "composeExtensions": [],
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "copilotAgents": {
+        "declarativeAgents": [            
+            {
+                "id": "declarativeAgent",
+                "file": "declarativeAgent.json"
+            }
+        ]
+    },
+    "validDomains": [
+        "*.ngrok.io",
+        "*.ngrok-free.app",
+        "localhost"
+    ]
+}
